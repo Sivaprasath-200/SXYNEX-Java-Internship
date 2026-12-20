@@ -1,0 +1,20 @@
+# Compiled class files
+out/
+target/
+bin/
+*.class
+
+# Local runtime banking data and backups
+data/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
