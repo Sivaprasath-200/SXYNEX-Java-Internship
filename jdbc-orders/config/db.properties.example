@@ -1,0 +1,7 @@
+# Copy this file to config/db.properties and fill in your local PostgreSQL credentials.
+# Do NOT commit config/db.properties with real passwords.
+# Environment variables (DB_URL, DB_USER, DB_PASSWORD) take precedence over this file.
+
+db.url=jdbc:postgresql://localhost:5432/swynex_orders
+db.username=postgres
+db.password=your_postgres_password

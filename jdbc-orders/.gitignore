@@ -1,0 +1,18 @@
+# Compiled bytecode and build outputs
+out/
+target/
+build/
+*.class
+*.jar
+!lib/postgresql-42.7.5.jar
+
+# Local credentials (never commit)
+.env
+config/db.properties
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
